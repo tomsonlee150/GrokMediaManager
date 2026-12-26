@@ -10,6 +10,7 @@ Made by Kario Studio. Not affiliated with, endorsed by or sponsored by xAI or Gr
 
 - **Official website**: [grokmedia.kario-studio.com/manager](https://grokmedia.kario-studio.com/manager/)
 - **Chrome Web Store**: [Install Grok Media Manager](https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik)
+- **Microsoft Edge Add-ons**: [Install for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ahbdbofaclgldmcfaeofkbeanajgjpgg)
 - **Video**: [Two-minute walkthrough](https://www.youtube.com/watch?v=MGLyww0HNMI)
 - **Guides**: [How to organize your images, find an old prompt, fix folder problems](https://grokmedia.kario-studio.com/manager/guides/)
 - **Pricing**: [Free and Pro](https://grokmedia.kario-studio.com/manager/#pricing)
@@ -35,7 +36,7 @@ File items into a nested category tree, give them one to five stars and write no
 
 ### Four views, with filters and grouping
 - **Grid**, **List** (you choose the columns), **Nest** (a source image together with the videos made from it) and **Prompt** (every variation of the same prompt). Nest and Prompt fill in as prompts are recovered.
-- Filter by tag, type, video quality (SD, HD, 1080p), minimum rating, and Cloud (still on Grok) or Local (saved with Save to Local).
+- Filter by tag, type, video quality (SD, HD, 1080p), minimum rating, and where an item is: Cloud (still on Grok), Local (saved with Save to Local) or Local Only (saved, and since deleted on Grok).
 - In Grid and Nest, group by day, week, month, prompt, rating or Grok conversation. The sort order decides which groupings are offered.
 - Chrome's side panel shows your newest items next to grok.com and searches your whole library, 20 results at a time.
 
@@ -43,10 +44,10 @@ File items into a nested category tree, give them one to five stars and write no
 Download one item at a time for free. With Pro, download a whole selection at once, flat or in one folder per category.
 
 ### Save to Local (Pro)
-Copies images and videos into a folder on your computer, so you keep them even if Grok deletes them. Save a selection, or everything not saved yet. One file is saved at a time to stay within Grok's limits, and you can cancel at any point. Keep the Manager and a grok.com tab open while it runs.
+Copies images and videos into a folder on your computer, so you keep them even if Grok deletes them. Save a selection, or everything not saved yet. When you choose a folder, the extension first looks for files it saved there before, so only the missing ones are downloaded. One file is saved at a time to stay within Grok's limits, and you can cancel at any point. Keep the Manager and a grok.com tab open while it runs. A saved image or video opens from the Manager with one click.
 
 ### Backup & Restore (Pro)
-Writes your library records, tags, categories, ratings and notes to your media folder after a sync, while the Manager is open or when you next open it (one file per day, kept for 30 days). **Backup Now** writes one whenever you click it, kept until you delete it. Restore from any of them. The image and video files themselves are saved with Save to Local.
+Writes your library records, tags, categories, ratings and notes to your media folder after a sync, while the Manager is open or when you next open it (one file per day, kept for 30 days; the newest five stay longer). **Backup Now** writes one whenever you click it, kept until you delete it. Restore from any of them; your current library is backed up first. The image and video files themselves are saved with Save to Local.
 
 ## Free vs Pro
 
@@ -67,8 +68,8 @@ Writes your library records, tags, categories, ratings and notes to your media f
 
 ## Getting started
 
-1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik).
-2. Sign in to grok.com in a Chrome tab and keep it open.
+1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ahbdbofaclgldmcfaeofkbeanajgjpgg).
+2. Sign in to grok.com in a browser tab and keep it open.
 3. Click the extension icon, then **Sync Full Library**.
 4. Click **Open Manager** to tag, rate, categorize and search.
 5. In the Manager's sidebar, click **Recover prompts** once, so that search also finds your older items by prompt. A large library can take a while; it runs in the background.
@@ -77,7 +78,29 @@ The interface is available in English, 繁體中文, 简体中文, 日本語, �
 
 ## Changelog
 
-### v1.0.7 (Latest, 2026-12-18)
+The versions and dates below are for the Chrome Web Store. Microsoft Edge gets each version after Microsoft's own review.
+
+### v1.0.9 (Latest, 2026-12-26)
+- **Your media folder is checked before anything is downloaded.** After a reinstall, on a new computer or when you change the folder, files the extension saved there before are recognized, and only the missing ones are downloaded. You can see the progress
+- **Add back items deleted on Grok** (Pro): if your media folder still holds their files and one of its backups knows them, the extension offers to put them back in your library, with prompts, ratings, notes and tags
+- **Local Only** view: shows just the saved items that were deleted on Grok
+- **Open File**: opens a saved image or video in a new tab. You can also copy its file name to find it on your computer
+- Download now works for saved items that were deleted on Grok: the copy comes from your media folder
+- Fixed: with the media folder in a cloud drive such as Google Drive, scrolling through many items could block the folder for a long time
+- Fixed: some liked images lost their "saved" mark after a full check, although the file was still there
+
+### v1.0.8 (2026-12-25)
+- **Monthly plan**: Pro now stays on for 3 days past the renewal date while the extension checks the payment. If a saved license key is no longer active, the License panel says why
+- Fixed: text you were typing into a note could disappear when the library updated in the background, or when you closed the tab
+- Fixed: dragging a card for more than half a second turned on multi-select
+- Fixed: in languages typed with an input method, such as Japanese or Chinese, the Enter that confirms a word also submitted the field
+- **Safer backups**: before a restore, the extension backs up your current library. The newest five automatic backups are kept even after 30 days, and a warning appears when an automatic backup fails
+- After you change the media folder, automatic backups go to the new folder right away
+- Save to Local stops and says why when the disk is full or the folder can't be written to
+- When Grok is busy, a sync keeps trying for longer, and it tells you if Grok's rate limit stopped it
+- Rating a Prompt group of 10 or more items asks first if that would change ratings you already gave
+
+### v1.0.7 (2026-12-18)
 - **Downloading two or more items at once is now a Pro feature.** Downloading one item at a time stays free
 - New full name in the store: Grok Media Manager: Organizer & Backup for Grok Imagine
 
